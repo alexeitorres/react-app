@@ -1,0 +1,63 @@
+body {
+  background-image: url("https://images.pexels.com/photos/879355/pexels-photo-879355.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+  text-align: center;
+}
+
+.message {
+  font-size: 50px;
+  font-weight: 800;
+}
+
+.mas {
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.mainContainer {
+  background-color: rgba(222, 222, 22, 0.60);
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+.numberBoxDiv {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+.numberBox {
+  width: 50px;
+  background-color: lightgray;
+  color: black;
+  padding: 5px 10px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+}
+
+.numberBox:focus {
+  outline: none;
+}
+
+.result {
+  width: 80px;
+  margin: 0 auto;
+  border-radius: 10px;
+  background: black;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+}
